@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "297286411044",
+    "project_id": "bookify-v1",
+    "storage_bucket": "bookify-v1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297286411044:android:67dab8db5ba69fca1309b1",
+        "android_client_info": {
+          "package_name": "com.devatrii.bookify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWfcv5OCwhm0cwiBzSzCJBigDjUs2N8vU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
